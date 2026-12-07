@@ -1,3 +1,9 @@
+rust-memchr (2.8.3-1+deb14u0+pexip25u1) pexip-trixie; urgency=medium
+
+  * New upstream release
+
+ -- Huw Jones <huw@pexip.com>  Mon, 07 Dec 2026 10:52:27 +0000
+
 rust-memchr (2.8.3-1) unstable; urgency=medium
 
   * Team upload.
