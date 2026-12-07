@@ -5,14 +5,14 @@ Upstream-Contact: Andrew Gallant <jamslam@gmail.com>
 Source: https://github.com/BurntSushi/memchr
 
 Files: *
-Copyright: 2015 Andrew Gallant <jamslam@gmail.com>
+Copyright: 2015-2024 Andrew Gallant <jamslam@gmail.com>
  bluss
 License: Unlicense or MIT
 
 Files: debian/*
 Copyright:
- 2018-2021 Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
- 2018 Sylvestre Ledru <sylvestre@debian.org>
+ 2018-2025 Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+ 2018-2025 Sylvestre Ledru <sylvestre@debian.org>
 License: Unlicense or MIT
 
 License: MIT

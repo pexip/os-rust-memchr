@@ -1,3 +1,81 @@
+rust-memchr (2.8.3-1) unstable; urgency=medium
+
+  * Team upload.
+  * Package memchr 2.8.3 from crates.io using debcargo 2.8.4
+
+ -- Simon Quigley <tsimonq2@debian.org>  Mon, 27 Jul 2026 19:40:17 -0500
+
+rust-memchr (2.8.0-1) unstable; urgency=medium
+
+  * Team upload.
+  * Package memchr 2.8.0 from crates.io using debcargo 2.8.1
+
+ -- Alexander Kjäll <alexander.kjall@gmail.com>  Sun, 08 Mar 2026 19:53:19 +0100
+
+rust-memchr (2.7.6-1) unstable; urgency=medium
+
+  * Team upload.
+  * Package memchr 2.7.6 from crates.io using debcargo 2.7.11
+
+ -- Alexander Kjäll <alexander.kjall@gmail.com>  Sun, 30 Nov 2025 14:00:21 +0100
+
+rust-memchr (2.7.5-2) unstable; urgency=medium
+
+  * Team upload.
+  * Package memchr 2.7.5 from crates.io using debcargo 2.7.10
+  * drop rustc-dep-of-std features
+
+ -- Fabian Grünbichler <debian@fabian.gruenbichler.email>  Mon, 29 Sep 2025 16:06:24 +0200
+
+rust-memchr (2.7.5-1) unstable; urgency=medium
+
+  * Team upload
+  * Package memchr 2.7.5 from crates.io using debcargo 2.7.8
+
+ -- Jeremy Bícha <jbicha@ubuntu.com>  Fri, 29 Aug 2025 06:25:11 -0400
+
+rust-memchr (2.7.4-1) unstable; urgency=medium
+
+  * Package memchr 2.7.4 from crates.io using debcargo 2.6.1
+
+ -- Sylvestre Ledru <sylvestre@debian.org>  Tue, 15 Oct 2024 22:10:18 +0200
+
+rust-memchr (2.7.1-1) unstable; urgency=medium
+
+  * Team upload.
+  * Package memchr 2.7.1 from crates.io using debcargo 2.6.1
+
+ -- Peter Michael Green <plugwash@debian.org>  Tue, 06 Feb 2024 21:55:18 +0000
+
+rust-memchr (2.6.4-3) unstable; urgency=medium
+
+  * Team upload.
+  * Re-enable dep on log
+
+ -- Blair Noctis <n@sail.ng>  Tue, 03 Oct 2023 06:38:12 +0000
+
+rust-memchr (2.6.4-2) unstable; urgency=medium
+
+  * Team upload.
+  * Fix previous patch, ignore test results to make build
+
+ -- Blair Noctis <n@sail.ng>  Mon, 02 Oct 2023 12:18:19 +0000
+
+rust-memchr (2.6.4-1) unstable; urgency=medium
+
+  * Team upload.
+  * Package memchr 2.6.4 from crates.io using debcargo 2.6.0
+  * Temporarily disable dep on log to unblock regex and regex-automata
+
+ -- Blair Noctis <n@sail.ng>  Mon, 02 Oct 2023 11:25:43 +0000
+
+rust-memchr (2.6.3-1) unstable; urgency=medium
+
+  * Team upload.
+  * Package memchr 2.6.3 from crates.io using debcargo 2.6.0
+
+ -- Blair Noctis <n@sail.ng>  Sun, 01 Oct 2023 17:03:55 +0000
+
 rust-memchr (2.5.0-1+pexip24u1) pexip; urgency=medium
 
   * Prepare Pexip packaging
